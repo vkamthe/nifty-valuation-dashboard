@@ -7,8 +7,8 @@
     "ret6m": 6.45
   },
   "Nifty Midcap 100": {
-    "cur": 61264.15,
-    "date": "22 Dec 2026"
+    "cur": 61446.25,
+    "date": "23 Dec 2026"
   },
   "Nifty Smallcap 250": {
     "cur": 18001.8,
@@ -18,8 +18,8 @@
     "ret6m": 1.63
   },
   "Nifty Microcap 250": {
-    "cur": 24543.45,
-    "date": "22 Dec 2026"
+    "cur": 24691.4,
+    "date": "23 Dec 2026"
   },
   "Nifty 500": {
     "cur": 23916.5,
@@ -28,5 +28,5 @@
     "ret3m": 4.62,
     "ret6m": 3.34
   },
-  "updated": "23 Dec 2026 01:19 IST"
+  "updated": "24 Dec 2026 00:59 IST"
 }
