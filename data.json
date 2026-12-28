@@ -4,32 +4,29 @@
     "date": "24 Dec 2026",
     "ret1m": -0.27,
     "ret3m": 9.61,
-    "ret6m": 5.24,
-    "ret1y": -3.3
+    "ret6m": 5.24
   },
   "Nifty Midcap 100": {
-    "cur": 60868.7,
-    "date": "24 Dec 2026"
+    "cur": 61081.35,
+    "date": "28 Dec 2026"
   },
   "Nifty Smallcap 250": {
     "cur": 17874.45,
     "date": "24 Dec 2026",
     "ret1m": 1.2,
     "ret3m": -1.55,
-    "ret6m": 0.5,
-    "ret1y": 7.39
+    "ret6m": 0.5
   },
   "Nifty Microcap 250": {
-    "cur": 24625.0,
-    "date": "24 Dec 2026"
+    "cur": 24542.7,
+    "date": "28 Dec 2026"
   },
   "Nifty 500": {
     "cur": 23664.05,
     "date": "24 Dec 2026",
     "ret1m": -0.35,
     "ret3m": 4.93,
-    "ret6m": 2.33,
-    "ret1y": -0.78
+    "ret6m": 2.33
   },
-  "updated": "26 Dec 2026 00:43 IST"
+  "updated": "29 Dec 2026 04:42 IST"
 }
